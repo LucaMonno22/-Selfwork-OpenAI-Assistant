@@ -1,0 +1,44 @@
+# TechFix - Knowledge Base Aziendale
+
+## Informazioni Generali
+TechFix è un centro specializzato in assistenza informatica hardware e software.
+### Missione
+Fornire supporto tecnologico di alta qualità, economico e accessibile a tutti.
+### Valori
+- Professionalità
+- Trasparenza nei prezzi
+- Velocità d'intervento
+- Protezione dati personali
+
+## Prodotti e Servizi
+
+### Assistenza Hardware
+#### Pacchetto Riparazione Rapida
+- Diagnostica gratuita iniziale
+- Sostituzione componenti con pezzi originali
+- Garanzia di 6 mesi sulla riparazione
+
+### Assistenza Software
+#### Pacchetto Ottimizzazione
+- Installazione aggiornamenti di sicurezza
+- Rimozione software inutili
+- Ottimizzazione tempi di avvio
+
+## Supporto Clienti
+
+### Canali
+- Email: assistenza@techfix.it
+- Telefono: 06-1234-5678
+- Orari: Lun-Ven 9:00-18:00, Sab 9:00-12:00
+
+### Procedure
+1. Apertura ticket:
+   - Tempi di risposta: entro 4 ore lavorative.
+   - Dati necessari: Marca/Modello dispositivo, Descrizione problema.
+2. Cambio piano:
+   - È possibile modificare il tipo di pacchetto prima dell'inizio della lavorazione.
+
+## Politiche Aziendali
+- Pagamenti accettati: Bonifico, Carte, Contanti.
+- Scadenza fattura: 15 giorni dall'emissione.
+- Privacy: Conformità totale GDPR per i dati trattati.
